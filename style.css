@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(254, 255, 222);
+    font-family: Arial, sans-serif;
+}
+
+#parent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    min-height: 100vh;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+/* Common styling for all three cards */
+#a, #b, #c {
+    width: 300px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+img {
+    height: 450px;
+    width: 100%;
+    object-fit: cover;
+}
+
+h3 {
+    font-family: Impact, Haettenschweiler,
+                 'Arial Narrow Bold', sans-serif;
+    font-size: 45px;
+    margin: 10px 0;
+}
+
+p {
+    padding: 0 15px;
+    line-height: 1.5;
+}
+
+#a1 {
+    color: rgb(224, 113, 252);
+}
+
+#a2 {
+    color: rgb(132, 191, 247);
+}
+
+#a3 {
+    color: rgb(252, 26, 26);
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #444;
+}
