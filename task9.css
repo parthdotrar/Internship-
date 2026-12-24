@@ -1,0 +1,166 @@
+.parent{
+    height: 200px;
+    width: 200px;
+    display: inline-block;
+    position: absolute;
+}
+#a1{
+    top: 0px;
+    left: 200px;
+    background-image:url("./source/images\ \(3\).jpg");
+    background-size: cover;
+}
+#a2{
+    top: 0px;
+    left: 400px;
+}
+#a3{
+    top: 0px;
+    left: 600px;
+    background-image:url("./source/images\ \(3\).jpg");
+    background-size: cover;
+}
+#a4{
+    top: 0px;
+    left: 800px;
+}
+#a5{
+    top: 0px;
+    left: 1000px;
+    background-image:url("./source/images\ \(3\).jpg");
+    background-size: cover;
+}
+#a6{
+    top: 0px;
+    left: 1200px;
+}
+#a7{
+    top: 0px;
+    left: 1400px;
+    background-image:url("./source/images\ \(3\).jpg");
+    background-size: cover;
+}
+#a8{
+    top: 0px;
+    left: 1600px;
+}
+#a9{
+    top: 200px;
+    left: 0px;
+    background-image: url(source/images\ \(3\).jpg);
+    background-size: cover;
+}
+#a10{
+    top: 200px;
+    left: 200px;
+}
+#a11{
+    top: 200px;
+    left: 400px;
+    background-image: url(source/images\ \(3\).jpg);
+    background-size: cover;
+}
+#a12{
+    top: 200px;
+    left: 600px;
+}
+#a13{
+    top: 200px;
+    left: 800px;
+    background-image: url(source/images\ \(3\).jpg);
+    background-size: cover;
+}
+#a14{
+    top: 200px;
+    left: 1000px;
+}
+#a15{
+    top: 200px;
+    left: 1200px;
+    background-image: url(source/images\ \(3\).jpg);
+    background-size: cover;
+}
+#a16{
+    top: 200px;
+    left: 1400px;
+}
+#a17{
+    top: 400px;
+    left: 200px;
+    background-image:url("./source/images\ \(3\).jpg");
+    background-size: cover;
+}
+#a18{
+    top: 400px;
+    left: 400px;
+}
+#a19{
+    top: 400px;
+    left: 600px;
+    background-image:url("./source/images\ \(3\).jpg");
+    background-size: cover;
+}
+#a20{
+    top: 400px;
+    left: 800px;
+}
+#a21{
+    top: 400px;
+    left: 1000px;
+    background-image:url("./source/images\ \(3\).jpg");
+    background-size: cover;
+}
+#a22{
+    top: 400px;
+    left: 1200px;
+}
+#a23{
+    top: 400px;
+    left: 1400px;
+    background-image:url("./source/images\ \(3\).jpg");
+    background-size: cover;
+}
+#a24{
+    top: 400px;
+    left: 1600px;
+}
+#a25{
+    top: 600px;
+    left: 0px;
+    background-image: url(source/images\ \(3\).jpg);
+    background-size: cover;
+}
+#a26{
+    top: 600px;
+    left: 200px;
+}
+#a27{
+    top: 600px;
+    left: 400px;
+    background-image: url(source/images\ \(3\).jpg);
+    background-size: cover;
+}
+#a28{
+    top: 600px;
+    left: 600px;
+}
+#a29{
+    top: 600px;
+    left: 800px;
+    background-image: url(source/images\ \(3\).jpg);
+    background-size: cover;
+}
+#a30{
+    top: 600px;
+    left: 1000px;
+}
+#a31{
+    top: 600px;
+    left: 1200px;
+    background-image: url(source/images\ \(3\).jpg);
+    background-size: cover;
+}
+#a32{
+    top: 600px;
+    left: 1400px;
+}
