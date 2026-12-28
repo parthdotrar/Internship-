@@ -1,0 +1,167 @@
+#main{
+    height: 100%;
+    width: 100%;
+}
+#emo{
+    height: 400px;
+    width: 400px;
+    border-radius: 50%;
+    position: relative;
+    border: 1px solid black;
+    top: 110px;
+    left: 560px;
+    background-color: rgb(248, 203, 42);
+}
+#eyebr{
+    height: 100px;
+    bottom: 100px;
+    position: relative;
+    top: 60px;
+    animation-name: ebr;
+    animation: ebr infinite 1s;
+}
+#a1{
+    height: 20px;
+    width: 91px;
+    border: 1px solid black;
+    position: relative;
+    left: 53px;
+    top: 12px;
+    display: inline-block;
+    border-radius: 50%;
+    background-color: rgb(142, 91, 24);
+}
+#a2{
+    height: 20px;
+    width: 91px;
+    border: 1px solid black;
+    position: relative;
+    left: 156px;
+    top: 12px;
+    display: inline-block;
+    border-radius: 50%;
+    background-color: rgb(142, 91, 24);
+}
+#eye{
+    height: 100px;
+    width: 399px;
+    position: relative;
+    display: inline-block;
+}
+#eye1{
+    height: 100px;
+    width: 85px;
+    border: 1px solid black;
+    position: relative;
+    top: 0px;
+    left: 54px;
+    background-color: white;
+    border-radius: 50%;
+    display: inline-block;
+}
+#eye2{
+    height: 100px;
+    width: 85px;
+    border: 1px solid black;
+    position:relative;
+    top: 0px;
+    left: 166px;
+    background-color: white;
+    border-radius: 50%;
+    display: inline-block;
+}
+    
+#mouth
+    {height: 85px;
+    width: 100px;
+    border: 1px solid black;
+    position:relative;
+    top: 34px;
+    left: 150px;
+    background-color: rgb(110, 53, 25);
+    border-radius: 50%;
+    display: inline-block;
+    animation:khol 2s infinite;
+}
+#eyeb1
+{
+    position: relative;
+    display: inline-block;
+    height: 45px;
+    width: 35px;
+    background-color: black;
+    top: 28px;
+    left: 25px;
+    border-radius: 50%;
+    animation:e1 2s infinite;
+    
+}
+#eyeb2
+{
+    position: relative;
+    display: inline-block;
+    height: 45px;
+    width: 35px;
+    background-color: black;
+    top: 28px;
+    left: 25px;
+    border-radius: 50%;
+    animation:e2 2s infinite;
+}
+@keyframes ebr{
+    0%{
+        top:60px ;
+    }
+    50%{
+        top: 40px;
+    }
+    100%{
+        top: 60px;
+    }
+}
+@keyframes e1{
+    0%{
+       left: 25px; 
+    }
+    25%{
+        left: 4px;
+    }
+    50%{
+        left:25px;
+    }
+    75%{
+        left: 49px;
+    }
+    100%{
+        left: 25px;
+    }
+}
+@keyframes e2{
+    0%{
+       left: 25px; 
+    }
+    25%{
+        left: 4px;
+    }
+    50%{
+        left:25px;
+    }
+    75%{
+        left: 49px;
+    }
+    100%{
+        left: 25px;
+    }
+}
+@keyframes khol{
+    0%{
+        transform: scaleY(0.3);
+
+    }
+    50%{
+        transform: scaleY(1);
+    }
+    100%{
+        transform:scaleY(0.3);
+    }
+}
